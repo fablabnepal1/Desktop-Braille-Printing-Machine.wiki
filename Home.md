@@ -10,10 +10,10 @@ This project is an attempt to use spare parts from old printers to develop a wor
 
 ## Getting Started and Basic Setup
 
-* What is Braille?
-* Mechanical Systems
-* Electronics systems
-* Assembly
-* Interface Connection
-* Tests and refinements
+## What is Braille?
+## Mechanical Systems
+## Electronics systems
+## Assembly
+## Interface Connection
+## Tests and refinements
 
