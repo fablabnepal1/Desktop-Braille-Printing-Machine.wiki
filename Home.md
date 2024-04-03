@@ -10,10 +10,12 @@ This project is an attempt to use spare parts from old printers to develop a wor
 
 ## Getting Started and Basic Setup
 
-## What is Braille?
-## Mechanical Systems
-## Electronics systems
-## Assembly
-## Interface Connection
-## Tests and refinements
+* What is braille?
+[Braille script is a set of dots mapping to specific letters.](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/wiki/What-is-a-Braille-%3F)
+Braille script is a set of dots mapping to specific letters.
+* Mechanical Systems
+* Electronics systems
+* Assembly
+* Interface Connection 
+* Tests and refinements
 
