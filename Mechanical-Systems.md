@@ -21,9 +21,9 @@ The braille printer consists of different mechanical components such as housing,
 ![viber_image_2024-04-04_17-27-41-443](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/97d7442c-db44-498d-93cc-e52d4a5cd62b)
 
 ### 5. Rails and Pulleys
-![viber_image_2024-04-04_17-27-42-139](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/as
-![viber_image_2024-04-04_17-27-41-801](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/f1972f31-af80-48aa-9c92-e77a2621bff8)
-sets/152140777/046a8103-b50d-4d5d-acb2-88f0666e47f0)
+![viber_image_2024-04-04_17-27-42-139](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/a538e8aa-1723-41f6-b0b0-5f450d3435c6)
+![viber_image_2024-04-04_17-27-41-801](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/2fb25bc3-feea-4615-adbe-335a393d1b16)
+
 
 
 ### 6. Linear bearing and Housing
