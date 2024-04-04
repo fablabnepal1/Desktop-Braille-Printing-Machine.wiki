@@ -8,7 +8,14 @@ Of the estimated 36 million total worldwide population of blind individuals, sli
 This project is an attempt to use spare parts from old printers to develop a working braille printing machine to print on a A5 size paper.
 
 
-## Getting Started and Basic Setup
+Getting Started and Basic Setup
+
+After the machine has been assembled, the following steps are done to print on braille script:
+> 1. Use [Braillerap](https://crocsg.github.io/BrailleRap/) to generate Gcode  
+> 2. Conditioning and reviewing Gcode for correctness.
+> 3. Power the braille printer and connect it to the interface.
+> 4. Load Gcode into the interface and send it to the machine.
+> 5. Load the paper, manage it, and print on the paper.
 
 [What is braille?](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/wiki/What-is-a-Braille-%3F)
 * Mechanical Systems
