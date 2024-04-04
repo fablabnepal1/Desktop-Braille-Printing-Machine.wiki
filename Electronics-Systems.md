@@ -46,6 +46,6 @@ Fan output from the TinyG is constant voltage output and has no control using th
 
 ### 6. Limit switch
 
-For homing the motors , limit switch are used at the end of axis terminal.
+For homing the motors , limit switch are used at the end of axis terminal. Limit switch definition is an electromechanical switch that operates by any physical force or the movement of a machine. These switches are very helpful in detecting the absence or presence of an object, counting, detecting speed, detecting movement range, travel limit, positioning, etc. These switches include three terminals NO (Normally Open), NC (Normally Open) & Common.
 
 ![Picture16](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/814cbc4d-5073-4adf-96d1-8663b859a377)
