@@ -11,6 +11,12 @@ Link: [Read more about tinyG](https://github.com/synthetos/TinyG/wiki)
 
 ### 2. Controller box
 
+For storing the tinyG board, a controller box is developed.
+Version 1: 3D printed controller box is developed .
+
+![Picture6](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/38334085-9f95-410a-8f42-87c653699833)
+![Picture5](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/601ddc11-ccdd-413e-b9a4-0efd9824da6c)
+
 
 
 
