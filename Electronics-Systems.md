@@ -15,9 +15,10 @@ For storing the tinyG board, a controller box is developed.
 Version 1: 3D printed controller box is developed .
 
 ![Picture6](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/38334085-9f95-410a-8f42-87c653699833)
-![Picture5](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/601ddc11-ccdd-413e-b9a4-0efd9824da6c)
 
 
+Version 2 : Laser cut box is used to house the board and limit switch also.
+![viber_image_2024-04-04_17-27-41-878](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/4a70cba8-2daa-4211-bd0c-699a2be16d56)
 
 
 ### 3. Nema17 motors and parameters
