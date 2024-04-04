@@ -24,8 +24,6 @@ Version 1: 3D printed controller box is developed .
 
 The stepper motors that we have used are 17PM-K374BN01CN model, bipolar type joined with the driver of TinyG board.
 
-![viber_image_2024-04-03_12-56-43-995](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/140875358/d90e1a80-e6d4-476e-b084-12f240e180e0)
-
 The specifications of motors are shown below:   
 
 ![Picture11](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/867addc2-fad8-4400-9b60-76b62f637b5d)
