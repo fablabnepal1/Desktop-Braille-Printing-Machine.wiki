@@ -7,6 +7,8 @@ Solenoid->Done
 
 ### Tests and Refinements
 
+For the test version setup, following tests and improvements are done : 
+
 Test 1 :
 ![Picture21](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/48b17c3a-c436-4bc5-957c-5a5351915bbe)
 
@@ -36,8 +38,11 @@ Test 3:
 Problem Observed | Rectification
 -- | --
 Less penetration	| Proper thickness of paper is used.
-Vertically mirrored letter | 
 
 
-After that test 4 is done :
+Test 4 :
 ![Picture24](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/92802cd8-1bcf-4fd5-8cc1-76e17ba1ef68)
+
+Problem Observed | Rectification
+-- | --
+Vertically mirrored letter | The solenoid should engrave from upside down , so next version is developed.
