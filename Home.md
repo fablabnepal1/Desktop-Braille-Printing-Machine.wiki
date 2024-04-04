@@ -10,7 +10,7 @@ This project is an attempt to use spare parts from old printers to develop a wor
 
 ## Getting Started and Basic Setup
 
-*[What is braille?](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/wiki/What-is-a-Braille-%3F)
+[What is braille?](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/wiki/What-is-a-Braille-%3F)
 * Mechanical Systems
 * Electronics systems
 * Assembly
