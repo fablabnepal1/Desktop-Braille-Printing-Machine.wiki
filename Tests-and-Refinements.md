@@ -7,12 +7,12 @@ Solenoid->Done
 
 ### Tests and Refinements
 
+The test version setup is developed using the old 3D printer.
 
 https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/86a4eda6-1303-4c5d-b6ea-f5c6781279ad
 
 
-
-For the test version setup  developed using the old 3D printer, following tests and improvements are done : 
+Following tests and improvements are done using the test setups : 
 
 Test 1 :
 
