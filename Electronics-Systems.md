@@ -5,7 +5,7 @@ The main controller is TinyG along with other accessories. The basic electronic 
 
 The TinyG project is a multi-axis motion control system. It is designed for CNC applications and other applications that require highly precise motion control. TinyG is meant to be a complete embedded solution for small/medium motor control. 
 
-![IMG_20231219_122103](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/140875358/e2b8dbd6-7227-4506-8693-3de63a77864b)
+![IMG_20231219_122103](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/140875358/e2b8dbd6-7227-4506-8693-3de63a778640b | width=100 )
 
 Link: [Read more about tinyG](https://github.com/synthetos/TinyG/wiki)
 
