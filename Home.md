@@ -13,23 +13,19 @@ This project is an attempt to use spare parts from old printers to develop a wor
 
 After the machine has been assembled, the following steps are done to print on braille script:
 
-### Use [Braillerap](https://crocsg.github.io/BrailleRap/) to generate Gcode .
+### 1. Use [Braillerap](https://crocsg.github.io/BrailleRap/) to generate Gcode .
 This site converts English to Braille and generates g code on the basis of a given text. We can  define the size of the paper on this site also.
 
 ![Picture20](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/a7539951-e3c8-45e1-b846-b68e16f43aa7)
 
 
-### Conditioning and reviewing Gcode for correctness.
-### Power the braille printer and connect it to the interface.
+### 2. Conditioning and reviewing Gcode for correctness.
+### 3. Power the braille printer and connect it to the interface.
 
 A DC power supply between 12 and 30 volts, 24 volts is ideal. It should be capable of providing 4 to 15 amps. Before connecting it to TinyG, turn on the power supply and make sure you have the correct voltage. Incorrect voltage or polarity can destroy the board!
 
-### Load Gcode into the interface and send it to the machine.
-### Load the paper, manage it, and print on the paper.
-
-
-
-To conclude, design, assembly and fabrication of braille printing prototype is done at fablab nepal lab under impact hub kathmandu. This project has really helped to enhance the skills in product design, CAD AND 3D printing along with handling microcontrollers. It has given insight into  CNC machining and the opportunity to build one. Overall, the project was successful.
+### 4. Load Gcode into the interface and send it to the machine.
+### 5. Load the paper, manage it, and print on the paper.
 
 
 ## Future Recommendations
@@ -42,5 +38,7 @@ To conclude, design, assembly and fabrication of braille printing prototype is d
 ## Roles and Contribution
 * Daya Bandhu Ghimire, Technical Associate in Fablab@IHK : Designer and developer
 * Pallab Shrestha, Lead Technical Officer in Fablab@IHK : Supervisor
+
+To conclude, design, assembly and fabrication of braille printing prototype is done at fablab nepal lab under impact hub kathmandu. This project has really helped to enhance the skills in product design, CAD AND 3D printing along with handling microcontrollers. It has given insight into  CNC machining and the opportunity to build one. Overall, the project was successful.
 
 
