@@ -4,7 +4,12 @@ The braille printer consists of different mechanical components such as housing,
 
 ### 1. System Box and Housing
 
+In this project, a system box and housing for a Braille printing machine were successfully designed and fabricated using laser cutting technology. The process began with conceptualizing and sketching the design while considering dimensions, component opening. A 3D model was then created using CAD software, serving as a digital blueprint for fabrication. Suitable materials were selected for each component, ensuring compatibility with the laser cutter.
+The design was optimized for laser cutting, with tolerances, material thickness, and kerf considered. Individual components were prepared as 2D vector files and imported into the laser cutter's software for fabrication. Each component was carefully cut, cleaned, and inspected for defects before assembly.
+
 <img src="https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/7a237908-ea30-4e61-9c06-b5d5422ce8b8" width="400">
+
+During assembly, components were slotted together in a sturdy structure. Finishing touches, such as sanding, painting, and labeling, were applied, followed by testing the Braille printing machine in its new enclosure, confirming proper functioning and design requirements were met.
 
 ### 2. Shafts and  Paper Rollers
 
