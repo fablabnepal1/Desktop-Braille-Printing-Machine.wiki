@@ -4,37 +4,48 @@ The braille printer consists of different mechanical components such as housing,
 
 ### 1. System Box and Housing
 
-![viber_image_2024-04-04_17-27-42-047](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/7a237908-ea30-4e61-9c06-b5d5422ce8b8)
+<img src="https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/7a237908-ea30-4e61-9c06-b5d5422ce8b8" width="400">
 
 ### 2. Shafts and  Paper Rollers
-![viber_image_2024-04-04_17-27-41-735](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/635a77ed-aee7-4a7e-854a-55ec868d3ce7)
-![viber_image_2024-04-04_17-27-42-290](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/d38f437f-7b45-4fdb-af7c-a0998c7cdd3c)
+
+<img src="https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/635a77ed-aee7-4a7e-854a-55ec868d3ce7" width="400">
+
+<img src="https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/d38f437f-7b45-4fdb-af7c-a0998c7cdd3c" width="400">
 
 
 ### 3. Bearing and Housing
-![viber_image_2024-04-04_17-27-42-224](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/3f4ade85-ab1f-4a59-ac45-aeaf296fe58c)
+
+<img src="https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/3f4ade85-ab1f-4a59-ac45-aeaf296fe58c" width="400">
 
 
 ### 4. Pulley and Belts
-![viber_image_2024-04-04_17-27-41-679](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/2458cff0-9e86-49f0-88c5-4161e688d02f)
 
-![viber_image_2024-04-04_17-27-41-443](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/97d7442c-db44-498d-93cc-e52d4a5cd62b)
+<img src="https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/2458cff0-9e86-49f0-88c5-4161e688d02f" width="400">
+
+<img src="https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/97d7442c-db44-498d-93cc-e52d4a5cd62b" width="400">
 
 ### 5. Rails and Pulleys
-![viber_image_2024-04-04_17-27-42-139](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/a538e8aa-1723-41f6-b0b0-5f450d3435c6)
-![viber_image_2024-04-04_17-27-41-801](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/2fb25bc3-feea-4615-adbe-335a393d1b16)
+
+<img src="https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/a538e8aa-1723-41f6-b0b0-5f450d3435c6" width="400">
+
+<img src="https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/2fb25bc3-feea-4615-adbe-335a393d1b16" width="400">
 
 
 
 ### 6. Linear bearing and Housing
-![Picture4](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/1db1c63a-0821-4b44-b970-1ad3c3261b09)
-![Picture3](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/5f13dbe3-20e9-4717-a388-03c8cb7f9cf7)
+
+<img src="https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/1db1c63a-0821-4b44-b970-1ad3c3261b09" width="400">
+
+<img src="https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/5f13dbe3-20e9-4717-a388-03c8cb7f9cf7" width="400">
 
 
 ### 7. Other mechanical parts
-![Picture2](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/8445a0c3-cad9-4104-b426-7e32e3b64341)
-![Picture1](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/752cc648-7747-461f-a335-0af27d1842e8)
 
-![Picture8](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/7acd1b4e-2e7a-4db2-8daa-0e0d3e728383)
-![Picture7](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/95c5651b-7eb2-485f-9f5a-826971fa499e)
+<img src="https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/8445a0c3-cad9-4104-b426-7e32e3b64341" width="400">
+
+<img src="https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/752cc648-7747-461f-a335-0af27d1842e8" width="400">
+
+<img src="https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/7acd1b4e-2e7a-4db2-8daa-0e0d3e728383" width="400">
+
+<img src="https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/95c5651b-7eb2-485f-9f5a-826971fa499e" width="400">
 
