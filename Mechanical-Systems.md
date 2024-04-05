@@ -34,7 +34,8 @@ Next, the bearing was test-fitted into the housing to ensure a proper fit.
 Next, a suitable belt was selected and purchased . Then, A 3D model of the pulley was created using CAD software, ensuring that the design matched the specifications of the belt, such as pitch, width, and diameter.
 Once the 3D model was finalized, it was exported as a printable file and sent to a 3D printer. Using a suitable filament material, such as PLA, the pulley was printed layer by layer until the complete part was formed. After printing, the pulley was carefully removed from the build plate, and any support structures were cleaned off. The belt was then test-fitted onto the 3D-printed pulley to ensure a proper fit and smooth rotation.
  
-<img src="https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/2458cff0-9e86-49f0-88c5-4161e688d02f" width="400">
+
+<img src="https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/b594bd0d-ba12-42cd-bde5-0490dca6fd4d" width="400">
 
 <img src="https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/97d7442c-db44-498d-93cc-e52d4a5cd62b" width="400">
 
