@@ -12,18 +12,18 @@ This project is an attempt to use spare parts from old printers to develop a wor
 ## Getting Started and Basic Setup
 
 After the machine has been assembled, the following steps are done to print on braille script:
-* 1. Use [Braillerap](https://crocsg.github.io/BrailleRap/) to generate Gcode . This site converts English to Braille and generates g code on the basis of a given text. We can  define the size of the paper on this site also.
+* Use [Braillerap](https://crocsg.github.io/BrailleRap/) to generate Gcode . This site converts English to Braille and generates g code on the basis of a given text. We can  define the size of the paper on this site also.
 
 ![Picture20](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/a7539951-e3c8-45e1-b846-b68e16f43aa7)
 
 
-* 2. Conditioning and reviewing Gcode for correctness.
-* 3. Power the braille printer and connect it to the interface.
+* Conditioning and reviewing Gcode for correctness.
+* Power the braille printer and connect it to the interface.
 
 A DC power supply between 12 and 30 volts, 24 volts is ideal. It should be capable of providing 4 to 15 amps. Before connecting it to TinyG, turn on the power supply and make sure you have the correct voltage. Incorrect voltage or polarity can destroy the board!
 
-* 4. Load Gcode into the interface and send it to the machine.
-* 5. Load the paper, manage it, and print on the paper.
+* Load Gcode into the interface and send it to the machine.
+* Load the paper, manage it, and print on the paper.
 
 
 
