@@ -15,8 +15,7 @@ https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/15214077
 Following tests and improvements are done using the test setups : 
 
 Test 1 :
-
-![Picture21](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/48b17c3a-c436-4bc5-957c-5a5351915bbe)
+<img src="https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/48b17c3a-c436-4bc5-957c-5a5351915bbe" width="400">
 
 
 Problem Observed | Rectification
@@ -26,9 +25,7 @@ Motor Vibration | Stepper motor parameter is adjusted.
 
 Test 2:
 
-
-![Picture22](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/f34b2b74-f5a1-465b-8657-e459b3071d19)
-
+<img src="https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/f34b2b74-f5a1-465b-8657-e459b3071d19" width="400">
 
 Problem Observed | Rectification
 -- | --
@@ -38,7 +35,7 @@ Motor Heating	| Current rating is adjusted
 
 Test 3:
 
-![Picture23](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/63741c33-481b-4ad5-a3d8-fb3e28f162f9)
+<img src="https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/63741c33-481b-4ad5-a3d8-fb3e28f162f9" width="400">
 
 
 Problem Observed | Rectification
@@ -48,7 +45,7 @@ Less penetration	| Proper thickness of paper is used.
 
 Test 4 :
 
-![Picture24](https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/92802cd8-1bcf-4fd5-8cc1-76e17ba1ef68)
+<img src="https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/92802cd8-1bcf-4fd5-8cc1-76e17ba1ef68" width="400">
 
 Problem Observed | Rectification
 -- | --
