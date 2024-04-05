@@ -7,6 +7,12 @@ The TinyG project is a multi-axis motion control system. It is designed for CNC 
 
 <img src="https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/9532e87e-1e48-46f7-9160-90346c82f1d9" width="400">
 
+While operating the board, different difficulties are encountered and solved simultaneously. One the problem encountered was :
+ 
+[Spdir was continiously flashing error.](https://github.com/synthetos/TinyG/wiki/SpDir-Continues-To-Flash-Error)
+
+This problem was solved using unlocking bits using ATmel-ice programmer as stated in the link.
+
 Link: [Read more about tinyG](https://github.com/synthetos/TinyG/wiki)
 
 ### 2. Controller box
