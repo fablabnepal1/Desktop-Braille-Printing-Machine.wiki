@@ -1,4 +1,4 @@
-### Wire and test all accessories
+### Wire and Connection Testing
 
 Test motors before wiring, never connect or disconnect anything (except possibly USB) with the power on. After testing motors, all motors are tested in a configuration with a solenoid actuator, limit switch and relay switch. All the components are configured/controlled individually using the tinyG controller. 
 Motor->done
