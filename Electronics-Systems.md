@@ -1,3 +1,7 @@
+The basic layout of electronics circuit is presented below.
+
+<img src=" https://github.com/fablabnepal1/Desktop-Braille-Printing-Machine/assets/152140777/bddf5ea6-1605-4b42-89c3-6fb4a596e6a9" width="400">
+
 
 The main controller is TinyG along with other accessories. The basic electronic components are: 
 
